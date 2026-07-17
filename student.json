@@ -1,0 +1,38 @@
+[
+    {
+        "id" : 1,
+        "nom" : "Landry",
+        "specialite" : "GLO",
+        "niveau" : 2
+    },
+    {
+        "id" : 2,
+        "nom" : "Mike",
+        "specialite" : "GRH",
+        "niveau" : 1
+    },
+    {
+        "id" : 3,
+        "nom" : "Jordan",
+        "specialite" : "GRH",
+        "niveau" : 2
+    },
+     {
+        "id" : 4,
+        "nom" : "Nelly",
+        "specialite" : "SANTE",
+        "niveau" : 1
+    },
+    {
+        "id" : 5,
+        "nom" : "Sandra",
+        "specialite" : "CGE",
+        "niveau" : 1
+    },
+    {
+        "id" : 6,
+        "nom" : "Ahmed",
+        "specialite" : "GLO",
+        "niveau" : 1
+    }
+]
